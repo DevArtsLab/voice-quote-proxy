@@ -9,7 +9,7 @@ importers:
   .:
     devDependencies:
       '@cloudflare/workers-types':
-        specifier: ^5.20261217.1
+        specifier: ^5.20260930.2
         version: 5.20261217.1
       typescript:
         specifier: ^5.9.2
