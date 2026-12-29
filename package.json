@@ -15,9 +15,5 @@
     "typescript": "^5.9.2",
     "wrangler": "^4.145.0"
   },
-  "allowScripts": {
-    "esbuild@*": true,
-    "workerd@*": true
-  },
   "packageManager": "pnpm@12.18.0"
 }
